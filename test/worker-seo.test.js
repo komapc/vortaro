@@ -552,6 +552,51 @@ describe('$ patterns in the URL', () => {
   });
 });
 
+describe('dictionary data in the JSON-LD', () => {
+  const EVIL = '</script><img src=x onerror=alert(1)>';
+  // Shards k and eo-k are read only here: the worker's shard cache outlives a test.
+  const env = () => ({
+    ASSETS: {
+      fetch: async (input) => {
+        const pathname = new URL(input.url || input).pathname;
+        if (pathname === '/index.html' || pathname === '/') {
+          return new Response(INDEX_HTML, { headers: { 'content-type': 'text/html' } });
+        }
+        if (pathname === '/seo/k.json') {
+          return new Response(JSON.stringify({ kato: { e: ['kato', EVIL], m: ['o__n'] } }));
+        }
+        if (pathname === '/seo/eo-k.json') {
+          return new Response(JSON.stringify({ kato: { i: ['kato', EVIL], m: ['o__n'] } }));
+        }
+        return new Response('not found', { status: 404 });
+      },
+    },
+  });
+  const ldBlocks = (html) => [...html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)]
+    .map((m) => JSON.parse(m[1]));
+
+  test.each(['io-eo', 'eo-io'])('cannot close the <script> element (%s)', async (dir) => {
+    const res = await worker.fetch(new Request(`https://vortaro.lipu.dev/${dir}/kato`), env());
+    expect(res.status).toBe(200);
+    const html = await res.text();
+    expect(html).not.toContain('<img src=x');
+    // The fixture shell has no scripts: every </script> closes one of the two JSON-LD blocks.
+    expect((html.match(/<\/script>/g) || []).length).toBe(2);
+    // The escaping is JSON-level, so the structured data still holds the exact strings.
+    const ld = ldBlocks(html);
+    expect(ld.map((d) => d['@type'])).toEqual(['BreadcrumbList', 'DefinedTerm']);
+    expect(ld[1].description).toBe(`${dir === 'io-eo' ? 'Esperanto' : 'Ido'}: kato, ${EVIL}`);
+    expect(ld[0].itemListElement[1].name).toBe('kato');
+  });
+
+  test('a <script> in the URL comes out escaped', async () => {
+    const res = await worker.fetch(new Request('https://vortaro.lipu.dev/io-eo/%3Cscript%3Ealert(1)%3C%2Fscript%3E'), makeEnv());
+    const html = await res.text();
+    expect(html).not.toContain('<script>');
+    expect(html).toContain('&lt;script&gt;');
+  });
+});
+
 // The fixture shell above is synthetic (bare <html>, attribute-free <h1>); run
 // the real index.html through the worker too, so the lang/hreflang/intro
 // rewrites are checked against the markup that actually ships.
