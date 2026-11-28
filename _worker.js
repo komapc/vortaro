@@ -8,6 +8,16 @@ const escapeHtml = (s) => String(s)
   .replace(/"/g, '&quot;')
   .replace(/'/g, '&#39;')
 
+// JSON for inside a <script> element. JSON.stringify leaves "</script>" and "<!--"
+// as they are, so a dictionary string could close the element and inject HTML.
+// The \u escapes keep the value identical for any JSON parser.
+const jsonForScript = (v) => JSON.stringify(v)
+  .replace(/</g, '\\u003c')
+  .replace(/>/g, '\\u003e')
+  .replace(/&/g, '\\u0026')
+  .replace(/\u2028/g, '\\u2028')
+  .replace(/\u2029/g, '\\u2029');
+
 // Remove the static SEO tags that the per-word injection replaces. Leaving the
 // originals in place means two <meta name="description"> / og:* sets per page,
 // and OG parsers take the FIRST occurrence — so shared word links showed the
@@ -449,7 +459,7 @@ async function handleRequest(request, env) {
             "@type": "BreadcrumbList",
             "itemListElement": [
               { "@type": "ListItem", "position": 1, "name": "Vortaro", "item": "https://vortaro.lipu.dev/" },
-              { "@type": "ListItem", "position": 2, "name": decodedWord, "item": canonicalUrl }
+              { "@type": "ListItem", "position": 2, "name": rawWord, "item": canonicalUrl }
             ]
           }
         ];
@@ -486,7 +496,7 @@ async function handleRequest(request, env) {
     <meta property="og:url" content="${canonicalUrl}">${eo ? '\n    <meta property="og:locale" content="eo_EO">' : ''}
     <meta name="twitter:title" content="${title}">
     <meta name="twitter:description" content="${description}">
-    ${ld.map((d) => `<script type="application/ld+json">${JSON.stringify(d)}</script>`).join('\n    ')}
+    ${ld.map((d) => `<script type="application/ld+json">${jsonForScript(d)}</script>`).join('\n    ')}
         `;
 
         html = setHtmlLang(stripDefaultSeoTags(html), eo ? 'eo' : 'io');
