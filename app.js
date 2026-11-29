@@ -67,7 +67,6 @@ function trackSearch(term, direction, resultCount) {
             return;
         }
         _lastTrackedSearch = key;
-        // eslint-disable-next-line no-undef
         if (typeof gtag === 'function') {
             // eslint-disable-next-line no-undef
             gtag('event', 'search', {
