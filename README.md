@@ -89,7 +89,16 @@ vortaro/
 clone, run `node generate_seo.js` once first.
 
 The sitemaps list only common words with at least two translations, plus the homepage's
-core vocabulary (`scripts/sitemap-filter.js`). Other word pages stay live and indexable.
+core vocabulary and the Google core below (`scripts/sitemap-filter.js`). Other word pages
+stay live and indexable.
+
+For **Google only**, just ~900 word pages are indexable: the 500 most frequent Ido
+lemmas in Ido Wikipedia (`scripts/google-core-io.json`), the homepage core vocabulary,
+and the eo-io pages of their primary translations. Every other non-thin word page
+carries `<meta name="googlebot" content="noindex,follow">`; other engines are
+unaffected (#192). `generate_seo.js` marks the core with `k:1` in the shards. To
+rebuild the list, run `node generate_seo.js` and then
+`node scripts/build-google-core.js <apertium-dev>/extractor/work/io_wiki_frequency.json`.
 
 The `yandex_*.html` files at the repo root are Yandex Webmaster ownership checks
 (`yandex_f7ea06667ea3f0ff.html` for vortaro.lipu.dev, `yandex_a4663d340339ec30.html`

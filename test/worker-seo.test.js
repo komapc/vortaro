@@ -49,7 +49,7 @@ const INDEX_HTML = `<!doctype html><html><head>
 </body></html>`;
 
 const HUNDO_SHARD = {
-  hundo: { e: ['hundo'], m: ['o__n'], s: ['perro', 'can'] },
+  hundo: { e: ['hundo'], m: ['o__n'], s: ['perro', 'can'], k: 1 },
   Hamburg: { e: ['Hamburgo'], m: ['o__n'] },
   hundeto: { e: ['hundeto'], m: ['o__n'] },
   hunda: { e: ['hunda'], m: ['a__adj'] },
@@ -57,7 +57,8 @@ const HUNDO_SHARD = {
   'hundo-ludo': { e: ['hundludo'], m: ['o__n'] },
 };
 // Flags set by generate_seo.js: t = thin (noindex), r = glosses that have an
-// eo-io page, x = the same string is also an eo-io headword.
+// eo-io page, x = the same string is also an eo-io headword, k = Google core
+// (the only word pages Googlebot may index, #192; here hundo and eo domo).
 const Z_SHARD = {
   'Zed Zulu': { e: ['Zed Zulu'], m: [], t: 1 },
   zom: { e: ['domo', 'homo'], m: [], r: ['domo'], x: 'zom' },
@@ -68,7 +69,7 @@ const Z_SHARD = {
 // is intentionally absent (identical-string entry, redirected to io-eo).
 // Diacritic words shard under the stripped letter (ĉ -> c).
 const EO_D_SHARD = {
-  domo: { i: ['hundo', 'hundeto'], m: ['o__n'] },
+  domo: { i: ['hundo', 'hundeto'], m: ['o__n'], k: 1 },
   'dua vorto': { i: ['hundeto'], m: [], t: 1 },
   doma: { i: ['hunda'], m: ['a__adj'] },
 };
@@ -160,7 +161,9 @@ describe('_worker.js fetch handler — ASSETS.fetch call sites', () => {
   test('homepage is served as-is (200, with its static intro)', async () => {
     const res = await worker.fetch(new Request('https://vortaro.lipu.dev/'), makeEnv({ spaFallback: true }));
     expect(res.status).toBe(200);
-    expect(await res.text()).toContain('HOME INTRO TEXT');
+    const html = await res.text();
+    expect(html).toContain('HOME INTRO TEXT');
+    expect(html).not.toContain('name="googlebot"'); // the Google noindex is for word pages only (#192)
   });
 
   test('(c) exception during the static-asset fetch is caught and falls back cleanly', async () => {
@@ -271,6 +274,55 @@ describe('_worker.js SEO meta handling', () => {
     }
     const normal = await (await worker.fetch(new Request('https://vortaro.lipu.dev/io-eo/hundo'), makeEnv())).text();
     expect(normal).not.toContain('name="robots"');
+  });
+
+  describe('Google core (k:1, #192)', () => {
+    const GOOGLEBOT_NOINDEX = '<meta name="googlebot" content="noindex,follow">';
+    const page = async (p) => {
+      const res = await worker.fetch(new Request('https://vortaro.lipu.dev' + p), makeEnv());
+      return { status: res.status, html: await res.text() };
+    };
+
+    test.each([
+      ['/io-eo/hundo', 'https://vortaro.lipu.dev/io-eo/hundo'],
+      ['/eo-io/domo', 'https://vortaro.lipu.dev/eo-io/domo'],
+      ['/io-eo/Hundo', 'https://vortaro.lipu.dev/io-eo/hundo'], // case variant of a core word
+    ])('core page %s is indexable for every engine', async (p, canonical) => {
+      const { status, html } = await page(p);
+      expect(status).toBe(200);
+      expect(html).toContain(`<link rel="canonical" href="${canonical}">`);
+      expect(html).not.toContain('name="googlebot"');
+      expect(html).not.toContain('name="robots"');
+    });
+
+    test.each([
+      ['/io-eo/hundeto', 'https://vortaro.lipu.dev/io-eo/hundeto'],
+      ['/eo-io/doma', 'https://vortaro.lipu.dev/eo-io/doma'],
+      ['/io-eo/hamburg', 'https://vortaro.lipu.dev/io-eo/Hamburg'], // case variant of a non-core word
+    ])('non-core page %s keeps its canonical and is noindex for Googlebot only', async (p, canonical) => {
+      const { status, html } = await page(p);
+      expect(status).toBe(200);
+      expect(html).toContain(`<link rel="canonical" href="${canonical}">`);
+      expect(html.split(GOOGLEBOT_NOINDEX)).toHaveLength(2);
+      expect(html).not.toContain('name="robots"');
+      expect(html).toContain('class="result-item"');
+    });
+
+    test.each([
+      '/io-eo/' + encodeURIComponent('Zed Zulu'),
+      '/eo-io/' + encodeURIComponent('dua vorto'),
+    ])('thin page %s keeps the robots noindex and gets no googlebot tag', async (p) => {
+      const { html } = await page(p);
+      expect(html).toContain('<meta name="robots" content="noindex,follow">');
+      expect(html).not.toContain('name="googlebot"');
+    });
+
+    test.each(['/io-eo/nekonata', '/eo-io/nekonatajxo'])('unknown word %s stays a robots-noindex 404 with no googlebot tag', async (p) => {
+      const { status, html } = await page(p);
+      expect(status).toBe(404);
+      expect(html).toContain('<meta name="robots" content="noindex">');
+      expect(html).not.toContain('name="googlebot"');
+    });
   });
 
   test('io-eo and eo-io pages of the same string cross-link; glosses with an eo page are linked', async () => {
@@ -454,6 +506,7 @@ describe('_worker.js SEO meta handling', () => {
     expect(html).toContain('<link rel="canonical" href="https://vortaro.lipu.dev/eo-io/">');
     expect(html).not.toContain(GENERIC_TITLE);
     expect(html).not.toContain('<link rel="canonical" href="https://vortaro.lipu.dev/">');
+    expect(html).not.toContain('name="googlebot"');
   });
 
   test('/eo-io 301s to /eo-io/, /io-eo and /io-eo/ 301 to the home page', async () => {
