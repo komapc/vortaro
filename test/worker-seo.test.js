@@ -161,7 +161,9 @@ describe('_worker.js fetch handler — ASSETS.fetch call sites', () => {
   test('homepage is served as-is (200, with its static intro)', async () => {
     const res = await worker.fetch(new Request('https://vortaro.lipu.dev/'), makeEnv({ spaFallback: true }));
     expect(res.status).toBe(200);
-    expect(await res.text()).toContain('HOME INTRO TEXT');
+    const html = await res.text();
+    expect(html).toContain('HOME INTRO TEXT');
+    expect(html).not.toContain('name="googlebot"'); // the Google noindex is for word pages only (#192)
   });
 
   test('(c) exception during the static-asset fetch is caught and falls back cleanly', async () => {
@@ -504,6 +506,7 @@ describe('_worker.js SEO meta handling', () => {
     expect(html).toContain('<link rel="canonical" href="https://vortaro.lipu.dev/eo-io/">');
     expect(html).not.toContain(GENERIC_TITLE);
     expect(html).not.toContain('<link rel="canonical" href="https://vortaro.lipu.dev/">');
+    expect(html).not.toContain('name="googlebot"');
   });
 
   test('/eo-io 301s to /eo-io/, /io-eo and /io-eo/ 301 to the home page', async () => {
