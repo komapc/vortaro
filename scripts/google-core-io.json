@@ -159,7 +159,6 @@
   "sur",
   "duesma",
   "mil",
-  "ex",
   "politikisto",
   "precipua",
   "ulu",
@@ -179,7 +178,6 @@
   "naturala",
   "disto",
   "ta",
-  "km",
   "urbala",
   "kantisto",
   "ca",
@@ -239,7 +237,6 @@
   "aktorino",
   "finar",
   "naskar",
-  "the",
   "anciena",
   "premio",
   "vinkar",
@@ -340,7 +337,6 @@
   "nacionala",
   "foyo",
   "quar",
-  "in",
   "komandar",
   "futbalisto",
   "papo",
@@ -407,7 +403,6 @@
   "laborar",
   "planto",
   "chefa",
-  "von",
   "situesar",
   "dek",
   "rivo",
@@ -502,6 +497,11 @@
   "sporto",
   "spozino",
   "medicino",
-  "ciencisto"
+  "ciencisto",
+  "dicar",
+  "lore",
+  "sendar",
+  "korto",
+  "subisar"
  ]
 }

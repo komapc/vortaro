@@ -11,7 +11,7 @@
 // this repo, so CI uses the committed list and never runs this script.
 const fs = require('fs');
 const path = require('path');
-const { rankLemmas, isCoreCandidate } = require('./google-core');
+const { rankLemmas, isFrequencyCandidate } = require('./google-core');
 
 const [freqPath, countArg] = process.argv.slice(2);
 if (!freqPath) {
@@ -31,7 +31,7 @@ for (const f of fs.readdirSync(seoDir)) {
 }
 
 const { items } = JSON.parse(fs.readFileSync(freqPath, 'utf8'));
-const words = rankLemmas(items, (w) => isCoreCandidate(w, io[w])).slice(0, count);
+const words = rankLemmas(items, (w) => isFrequencyCandidate(w, io[w])).slice(0, count);
 
 const out = path.join(__dirname, 'google-core-io.json');
 fs.writeFileSync(out, JSON.stringify({

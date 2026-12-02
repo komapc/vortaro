@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { isSitemapWorthy } = require('./scripts/sitemap-filter');
-const { isCoreCandidate } = require('./scripts/google-core');
+const { isCoreCandidate, isEoVerbForm } = require('./scripts/google-core');
 
 const DOMAIN = 'https://vortaro.lipu.dev';
 const DICTIONARY_PATH = path.join(__dirname, 'dictionary.json');
@@ -395,7 +395,8 @@ for (const w of googleIo) {
   data.k = 1;
   // The eo-io page of the primary translation, when it exists (r).
   const primary = String(data.e[0]).trim();
-  if ((data.r || []).includes(primary) && isCoreCandidate(primary, eoEntry(primary))) googleEo.add(primary);
+  if ((data.r || []).includes(primary) && isCoreCandidate(primary, eoEntry(primary))
+    && !isEoVerbForm(primary, eoEntry(primary))) googleEo.add(primary);
 }
 for (const w of googleEo) eoEntry(w).k = 1;
 if (googleIo.size < 200) throw new Error(`Google core has only ${googleIo.size} io-eo pages: is scripts/google-core-io.json stale?`);
@@ -486,8 +487,9 @@ writeSitemap('sitemap-pages.xml', [
   { loc: '/browse/', priority: '0.7' },
   ...browseUrls.map((u) => ({ loc: u, priority: '0.5' })),
 ]);
-const coreIoWords = new Set(coreIo.map(([w]) => w));
-const coreEoWords = new Set(coreEo.map(([w]) => w));
+// The Google core is always listed, so Google finds the pages it may index.
+const coreIoWords = new Set([...coreIo.map(([w]) => w), ...googleIo]);
+const coreEoWords = new Set([...coreEo.map(([w]) => w), ...googleEo]);
 let ioEoUrls = 0;
 letters.forEach((l) => {
   ioEoUrls += writeSitemap(

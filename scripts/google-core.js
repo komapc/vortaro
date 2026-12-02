@@ -23,9 +23,13 @@ const VERB_SUFFIXES = ['anta', 'inta', 'onta', 'ata', 'ita', 'ota', 'ante', 'int
 function lemmaCandidates(token) {
   const out = [];
   for (const suf of VERB_SUFFIXES) {
-    if (token.length > suf.length + 1 && token.endsWith(suf)) out.push(token.slice(0, -suf.length) + 'ar');
+    if (token.length > suf.length + 1 && token.endsWith(suf)) {
+      out.push(token.slice(0, -suf.length) + 'ar');
+    }
   }
-  if (token.length > 2 && token.endsWith('i')) out.push(token.slice(0, -1) + 'o');
+  if (token.length > 2 && token.endsWith('i')) {
+    out.push(token.slice(0, -1) + 'o');
+  }
   out.push(token);
   return out;
 }
@@ -37,10 +41,14 @@ function rankLemmas(items, isLemma) {
   const counts = new Map();
   for (const it of items) {
     const token = String(it.token || '');
-    if (!/^\p{Ll}/u.test(token)) continue; // capitalised = names, not vocabulary
-    const n = Number(it.lower != null ? it.lower : it.count) || 0;
+    if (!/^\p{Ll}/u.test(token)) {
+      continue; // capitalised = names, not vocabulary
+    }
+    const n = Number(it.lower ?? it.count) || 0;
     const lemma = lemmaCandidates(token).find(isLemma);
-    if (lemma) counts.set(lemma, (counts.get(lemma) || 0) + n);
+    if (lemma) {
+      counts.set(lemma, (counts.get(lemma) || 0) + n);
+    }
   }
   return [...counts.entries()]
     .sort((a, b) => b[1] - a[1] || (a[0] < b[0] ? -1 : 1))
@@ -51,4 +59,16 @@ function rankLemmas(items, isLemma) {
 const isCoreCandidate = (headword, data) => !!data && !data.t
   && !/\s/.test(headword) && /^\p{Ll}/u.test(headword);
 
-module.exports = { lemmaCandidates, rankLemmas, isCoreCandidate };
+// Frequent Wikipedia tokens that are dictionary noise rather than Ido words:
+// foreign words and abbreviations (von, in, km, ex) have no paradigm, and
+// English "the" slipped in as an adverb.
+const NOT_IDO = new Set(['the']);
+const isFrequencyCandidate = (headword, data) => isCoreCandidate(headword, data)
+  && (data.m || []).length > 0 && !NOT_IDO.has(headword);
+
+// Some Esperanto headwords are inflected verb forms (elektas, nomis) that the
+// extractor took over as glosses; an Esperanto verb lemma ends in -i.
+const isEoVerbForm = (headword, data) => (data.m || []).some((m) => m.includes('vblex'))
+  && !headword.endsWith('i');
+
+module.exports = { lemmaCandidates, rankLemmas, isCoreCandidate, isFrequencyCandidate, isEoVerbForm };

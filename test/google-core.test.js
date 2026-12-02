@@ -1,6 +1,6 @@
 const fs = require('fs');
 const path = require('path');
-const { lemmaCandidates, rankLemmas, isCoreCandidate } = require('../scripts/google-core');
+const { lemmaCandidates, rankLemmas, isCoreCandidate, isFrequencyCandidate, isEoVerbForm } = require('../scripts/google-core');
 
 describe('lemmaCandidates', () => {
   test.each([
@@ -55,6 +55,31 @@ describe('isCoreCandidate', () => {
     ['urbo', { e: ['urbo'], t: 1 }, false],
   ])('%s %j -> %s', (w, data, expected) => {
     expect(isCoreCandidate(w, data)).toBe(expected);
+  });
+});
+
+describe('isFrequencyCandidate', () => {
+  test.each([
+    ['urbo', { e: ['urbo'], m: ['o__n'] }, true],
+    ['von', { e: ['von'], m: [] }, false], // foreign word, no paradigm
+    ['km', { e: ['kilometro'] }, false],
+    ['the', { e: ['the'], m: ['e__adv'] }, false],
+    ['urbo', { e: ['urbo'], m: ['o__n'], t: 1 }, false],
+  ])('%s %j -> %s', (w, data, expected) => {
+    expect(isFrequencyCandidate(w, data)).toBe(expected);
+  });
+});
+
+describe('isEoVerbForm', () => {
+  test.each([
+    ['elektas', { m: ['ar__vblex'] }, true],
+    ['nomis', { m: ['ar__vblex'] }, true],
+    ['havi', { m: ['ar__vblex'] }, false],
+    ['ĝis', { m: ['__ij'] }, false],
+    ['domo', { m: ['o__n'] }, false],
+    ['kiu', {}, false],
+  ])('%s %j -> %s', (w, data, expected) => {
+    expect(isEoVerbForm(w, data)).toBe(expected);
   });
 });
 
