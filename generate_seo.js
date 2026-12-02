@@ -1,6 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 const { isSitemapWorthy } = require('./scripts/sitemap-filter');
+const { isCoreCandidate } = require('./scripts/google-core');
 
 const DOMAIN = 'https://vortaro.lipu.dev';
 const DICTIONARY_PATH = path.join(__dirname, 'dictionary.json');
@@ -373,6 +374,33 @@ for (const [name, content] of Object.entries(homeBlocks)) {
 }
 fs.writeFileSync(indexPath, homeHtml);
 console.log(`✅ Homepage content: ${coreIo.length}/${CORE_IDO.length} core Ido + ${coreEo.length}/${CORE_EO.length} core Esperanto words linked.`);
+
+// --- Google core (k:1): the only word pages Googlebot may index (#192) ------
+// Every other non-thin word page gets <meta name="googlebot" content="noindex,
+// follow"> from the worker; other engines are unaffected. See
+// scripts/google-core.js for why and how the list is chosen.
+const googleCoreFile = JSON.parse(fs.readFileSync(path.join(__dirname, 'scripts', 'google-core-io.json'), 'utf8'));
+// A missing or truncated list would noindex the whole dictionary for Google.
+if (!Array.isArray(googleCoreFile.words) || googleCoreFile.words.length < 200) {
+  throw new Error('scripts/google-core-io.json has fewer than 200 words');
+}
+const ioEntry = (w) => shards[shardKey(w)] && shards[shardKey(w)][w];
+const eoEntry = (w) => eoShards[eoShardKey(w)] && eoShards[eoShardKey(w)][w];
+const googleMissing = googleCoreFile.words.filter((w) => !isCoreCandidate(w, ioEntry(w)));
+const googleIo = new Set([...googleCoreFile.words, ...coreIo.map(([w]) => w)]
+  .filter((w) => isCoreCandidate(w, ioEntry(w))));
+const googleEo = new Set(coreEo.map(([w]) => w));
+for (const w of googleIo) {
+  const data = ioEntry(w);
+  data.k = 1;
+  // The eo-io page of the primary translation, when it exists (r).
+  const primary = String(data.e[0]).trim();
+  if ((data.r || []).includes(primary) && isCoreCandidate(primary, eoEntry(primary))) googleEo.add(primary);
+}
+for (const w of googleEo) eoEntry(w).k = 1;
+if (googleIo.size < 200) throw new Error(`Google core has only ${googleIo.size} io-eo pages: is scripts/google-core-io.json stale?`);
+console.log(`✅ Google core (indexable for Googlebot): ${googleIo.size} io-eo + ${googleEo.size} eo-io pages`
+  + `${googleMissing.length ? `; ${googleMissing.length} listed words not in the dictionary: ${googleMissing.slice(0, 10).join(', ')}` : ''}.`);
 
 // --- Language landing pages (/io/, /eo/, /ru/, /de/, /fr/, /es/) ------------
 // One page per language, hand-written in <lang>/index.html; the homepage is

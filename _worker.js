@@ -356,6 +356,9 @@ async function handleRequest(request, env) {
         let famShard = null;
         // Thin entry (t:1, decided in generate_seo.js): working page, noindex.
         let thin = false;
+        // Google core (k:1, generate_seo.js, #192): the only word pages
+        // Googlebot is allowed to index; see scripts/google-core.js.
+        let googleCore = false;
         let crossHtml = '';
         let linkedGloss = null; // io-eo: translations that have their own eo-io page
         if (direction === 'io-eo' && rawWord) {
@@ -370,6 +373,7 @@ async function handleRequest(request, env) {
             found = true; translations = entry.e; pos = posLabel(entry.m);
             canonicalLemma = lemma;
             thin = entry.t === 1;
+            googleCore = entry.k === 1;
             linkedGloss = new Set(entry.r || []);
             // (Skipped when that page is already linked as a gloss.)
             if (entry.x && !linkedGloss.has(entry.x)) {
@@ -402,6 +406,7 @@ async function handleRequest(request, env) {
             found = true; translations = entry.i; pos = posLabel(entry.m, PARADIGM_POS_EO);
             canonicalLemma = key;
             thin = entry.t === 1;
+            googleCore = entry.k === 1;
             if (entry.x) {
               crossHtml = `<p class="cross-link">Ankaŭ en Ido: <a href="/io-eo/${encodeURIComponent(entry.x)}">${escapeHtml(entry.x)}</a> (Ido → Esperanto)</p>`;
             }
@@ -481,12 +486,15 @@ async function handleRequest(request, env) {
         // Unknown words (either direction) are 404s with noindex and no
         // self-canonical (the /<dir>/<anything> space is infinite). Thin
         // entries are working pages kept out of the index (noindex,follow, no
-        // canonical: the two signals conflict). Others are indexable.
+        // canonical: the two signals conflict). Others are indexable, but
+        // for Googlebot only the Google core is (#192): the rest keep their
+        // self-canonical for other engines and tell Google alone noindex.
         const robotsTag = !found
           ? '<meta name="robots" content="noindex">'
           : thin
             ? '<meta name="robots" content="noindex,follow">'
-            : `<link rel="canonical" href="${canonicalUrl}">`;
+            : `<link rel="canonical" href="${canonicalUrl}">`
+              + (googleCore ? '' : '\n    <meta name="googlebot" content="noindex,follow">');
         const metaTags = `
     <title>${title}</title>
     <meta name="description" content="${description}">
