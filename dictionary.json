@@ -1,9 +1,9 @@
 {
   "metadata": {
-    "last_updated": "2026-11-09T12:42:46.908657",
-    "total_unique_ido_words": 37858,
+    "last_updated": "2026-12-03T09:31:12.585116",
+    "total_unique_ido_words": 37747,
     "source_stats": {
-      "bert_embeddings": 4324,
+      "bert_embeddings": 4202,
       "closed_class_tables": 87,
       "closed_class_tables_qualified": 2,
       "en_wiktionary_via": 3943,
@@ -13,16 +13,16 @@
       "function_word_override": 12,
       "function_words_seed": 3,
       "io_wikipedia": 330,
-      "io_wiktionary": 15029,
-      "morphological_expansion": 10073,
+      "io_wiktionary": 14959,
+      "morphological_expansion": 10056,
       "wikidata_labels": 11088,
       "wikipedia_langlinks": 14194
     },
     "version": "3.2",
     "junk_removed": 0,
-    "case_pairs_merged": 4421,
-    "spanish_from_es_wiktionary": 303,
-    "entries_with_spanish": 10962
+    "case_pairs_merged": 4410,
+    "spanish_from_es_wiktionary": 302,
+    "entries_with_spanish": 10937
   },
   "a": {
     "esperanto_words": [
@@ -5417,17 +5417,6 @@
       "a__adj"
     ]
   },
-  "adoptesar": {
-    "esperanto_words": [
-      "adoptis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "adoptismo": {
     "esperanto_words": [
       "adoptismo",
@@ -7951,19 +7940,6 @@
       "a__adj"
     ]
   },
-  "agnoskesar": {
-    "esperanto_words": [
-      "agnoskas",
-      "agnoskis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "agnoskinta": {
     "esperanto_words": [
       "agnoskinta"
@@ -9511,21 +9487,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "akompanar": {
-    "esperanto_words": [
-      "akompanas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "acompañar"
     ]
   },
   "akompanata": {
@@ -15664,8 +15625,7 @@
   },
   "altair": {
     "esperanto_words": [
-      "altaro",
-      "altas"
+      "altaro"
     ],
     "sources": [
       "bert_embeddings"
@@ -23599,17 +23559,6 @@
       "o__n"
     ]
   },
-  "anoncesis": {
-    "esperanto_words": [
-      "anoncis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "anonima": {
     "esperanto_words": [
       "anonima"
@@ -26111,17 +26060,6 @@
     "spanish_words": [
       "particular",
       "aparte"
-    ]
-  },
-  "apartenabis": {
-    "esperanto_words": [
-      "apartenis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "apartenanta": {
@@ -37045,17 +36983,6 @@
       "con atención"
     ]
   },
-  "atendar": {
-    "esperanto_words": [
-      "atendas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "atendo": {
     "esperanto_words": [
       "atenco"
@@ -37394,17 +37321,6 @@
       "desván"
     ]
   },
-  "atingabis": {
-    "esperanto_words": [
-      "atingas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "atingado": {
     "esperanto_words": [
       "atingado"
@@ -37505,7 +37421,6 @@
   },
   "atingir": {
     "esperanto_words": [
-      "atingis",
       "atingita"
     ],
     "sources": [
@@ -38274,18 +38189,6 @@
       "a__adj"
     ]
   },
-  "atribuesar": {
-    "esperanto_words": [
-      "atribuas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "atribuita": {
     "esperanto_words": [
       "atribuita"
@@ -38312,17 +38215,6 @@
     ],
     "spanish_words": [
       "atributivo"
-    ]
-  },
-  "atributesas": {
-    "esperanto_words": [
-      "atribuas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "atributo": {
@@ -47669,9 +47561,7 @@
   },
   "batisto": {
     "esperanto_words": [
-      "batisto",
-      "frapisto",
-      "trafisto"
+      "batisto"
     ],
     "sources": [
       "eowiki_langlinks",
@@ -56230,25 +56120,18 @@
       "o__n"
     ]
   },
-  "boleto": {
+  "Boleto": {
     "esperanto_words": [
-      "bovleto",
       "Boleto",
       "Boletus"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "hongo",
-      "seta"
     ]
   },
   "bolianta": {
@@ -63107,26 +62990,19 @@
       "o__n"
     ]
   },
-  "bulino": {
+  "Bulino": {
     "esperanto_words": [
-      "globino",
-      "bobelino",
       "Seĝnodo",
       "Maŝa nodo",
       "Segxnodo"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "bolina"
     ]
   },
   "buliono": {
@@ -83295,17 +83171,6 @@
       "o__n"
     ]
   },
-  "decidabis": {
-    "esperanto_words": [
-      "decidas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "decidado": {
     "esperanto_words": [
       "decidado"
@@ -83780,17 +83645,6 @@
     ],
     "spanish_words": [
       "defectuoso"
-    ]
-  },
-  "defendar": {
-    "esperanto_words": [
-      "defendas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "defendo": {
@@ -84980,18 +84834,6 @@
       "décima"
     ]
   },
-  "deklarabis": {
-    "esperanto_words": [
-      "deklaris",
-      "deklaras"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "deklarado": {
     "esperanto_words": [
       "deklarado"
@@ -85061,19 +84903,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "deklaresar": {
-    "esperanto_words": [
-      "deklaras",
-      "deklaris"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "deklarinta": {
@@ -86092,8 +85921,8 @@
   },
   "dementerio": {
     "esperanto_words": [
-      "psikiatria hospitalo",
-      "frenezulejo"
+      "frenezulejo",
+      "psikiatria hospitalo"
     ],
     "sources": [
       "en_wiktionary_via",
@@ -86103,7 +85932,7 @@
       "o__n"
     ],
     "spanish_words": [
-      "hospital psiquiátrico"
+      "hospital psiquiátrico, manicomio"
     ]
   },
   "dementeskar": {
@@ -91255,23 +91084,6 @@
       "a__adj"
     ]
   },
-  "devenar": {
-    "esperanto_words": [
-      "devenas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "derivar",
-      "resultar",
-      "provenir"
-    ]
-  },
   "deveno": {
     "esperanto_words": [
       "deveno"
@@ -91570,8 +91382,7 @@
       "dekstrino"
     ],
     "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
+      "io_wiktionary"
     ],
     "morfologio": [
       "o__n"
@@ -91709,17 +91520,6 @@
       "desinencia"
     ]
   },
-  "dezirabis": {
-    "esperanto_words": [
-      "deziris"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "deziranta": {
     "esperanto_words": [
       "deziranta"
@@ -91766,21 +91566,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "deziregar": {
-    "esperanto_words": [
-      "deziris"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "desear"
     ]
   },
   "dezirinda": {
@@ -95923,18 +95708,6 @@
       "dirección"
     ]
   },
-  "direktabis": {
-    "esperanto_words": [
-      "direktis",
-      "direktas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "direktado": {
     "esperanto_words": [
       "direktado",
@@ -96270,6 +96043,20 @@
       "bert_embeddings"
     ],
     "morfologio": []
+  },
+  "disdono": {
+    "esperanto_words": [
+      "distribuo"
+    ],
+    "sources": [
+      "io_wiktionary"
+    ],
+    "morfologio": [
+      "o__n"
+    ],
+    "spanish_words": [
+      "distribución"
+    ]
   },
   "disenterio": {
     "esperanto_words": [
@@ -97343,21 +97130,6 @@
       "o__n"
     ]
   },
-  "distala": {
-    "esperanto_words": [
-      "distanca"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "a__adj"
-    ],
-    "spanish_words": [
-      "distal"
-    ]
-  },
   "distanta": {
     "esperanto_words": [
       "malproksima",
@@ -97541,19 +97313,6 @@
     ],
     "spanish_words": [
       "distinguible"
-    ]
-  },
-  "distingesar": {
-    "esperanto_words": [
-      "distingas",
-      "distingis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "distingeso": {
@@ -97899,6 +97658,9 @@
     ],
     "morfologio": [
       "o__n"
+    ],
+    "spanish_words": [
+      "distribución"
     ]
   },
   "distributilo": {
@@ -101809,19 +101571,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "donacesar": {
-    "esperanto_words": [
-      "donacis",
-      "donas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "donacita": {
@@ -108817,17 +108566,6 @@
       "o__n"
     ]
   },
-  "egaleskas": {
-    "esperanto_words": [
-      "egalas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "egaleso": {
     "esperanto_words": [
       "egaleco",
@@ -110889,11 +110627,9 @@
   },
   "elektesar": {
     "esperanto_words": [
-      "elektas",
-      "elektis"
+      "esti elektita"
     ],
     "sources": [
-      "bert_embeddings",
       "io_wiktionary"
     ],
     "morfologio": [
@@ -115605,18 +115341,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "engajesar": {
-    "esperanto_words": [
-      "engaĝiĝis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "engajita": {
@@ -122138,26 +121862,18 @@
       "a__adj"
     ]
   },
-  "espineto": {
+  "Espineto": {
     "esperanto_words": [
-      "dornarbeteto",
-      "dornarbusteto",
       "Klaviceneto",
       "Spineto"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "espineta",
-      "clavicordio pequeño"
     ]
   },
   "espino": {
@@ -132316,30 +132032,6 @@
       "a__adj"
     ]
   },
-  "faligar": {
-    "esperanto_words": [
-      "falis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "faliigar": {
-    "esperanto_words": [
-      "falis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "faliinta": {
     "esperanto_words": [
       "malsukcesinta",
@@ -134983,8 +134675,6 @@
   "fekulo": {
     "esperanto_words": [
       "fekulo",
-      "fekaĵulo",
-      "ekskrementulo",
       "viskozigilo",
       "dikigilo"
     ],
@@ -138518,9 +138208,7 @@
   },
   "filiala": {
     "esperanto_words": [
-      "filia",
-      "fila",
-      "infana"
+      "filia"
     ],
     "sources": [
       "io_wiktionary",
@@ -142349,8 +142037,6 @@
   },
   "flugeskar": {
     "esperanto_words": [
-      "flugas",
-      "flugis",
       "flugi"
     ],
     "sources": [
@@ -143522,6 +143208,20 @@
       "o__n"
     ]
   },
+  "folohospitalo": {
+    "esperanto_words": [
+      "frenezulejo"
+    ],
+    "sources": [
+      "io_wiktionary"
+    ],
+    "morfologio": [
+      "o__n"
+    ],
+    "spanish_words": [
+      "manicomio"
+    ]
+  },
   "Folusz": {
     "esperanto_words": [
       "Folusz"
@@ -143673,17 +143373,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "fondir": {
-    "esperanto_words": [
-      "fondis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "fondisto": {
@@ -147132,17 +146821,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "franciscus": {
-    "esperanto_words": [
-      "francis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "franciskana": {
@@ -150939,15 +150617,16 @@
   },
   "fuganto": {
     "esperanto_words": [
-      "fuĝanto",
-      "forkuranto"
+      "fuĝanto"
     ],
     "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
+      "io_wiktionary"
     ],
     "morfologio": [
       "o__n"
+    ],
+    "spanish_words": [
+      "fugitivo"
     ]
   },
   "fugar": {
@@ -152078,6 +151757,17 @@
     ],
     "spanish_words": [
       "hurón"
+    ]
+  },
+  "furgoneto": {
+    "esperanto_words": [
+      "kamioneteto"
+    ],
+    "sources": [
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "o__n"
     ]
   },
   "furgono": {
@@ -162616,25 +162306,17 @@
       "a__adj"
     ]
   },
-  "globulino": {
+  "Globulino": {
     "esperanto_words": [
-      "globetino",
-      "korpetino",
-      "korpusklino",
       "Globulino"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "globulina"
     ]
   },
   "globulo": {
@@ -170917,31 +170599,6 @@
       "pesas"
     ]
   },
-  "haltigar": {
-    "esperanto_words": [
-      "haltis",
-      "haltas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "haltigesar": {
-    "esperanto_words": [
-      "haltis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "Haltiko": {
     "esperanto_words": [
       "Psiliodo"
@@ -173146,17 +172803,6 @@
       "e__adv"
     ]
   },
-  "havir": {
-    "esperanto_words": [
-      "havigis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "havonta": {
     "esperanto_words": [
       "havonta"
@@ -174660,9 +174306,7 @@
   },
   "helpir": {
     "esperanto_words": [
-      "helpis",
-      "helpanto",
-      "helpas"
+      "helpanto"
     ],
     "sources": [
       "bert_embeddings"
@@ -176176,21 +175820,6 @@
     ],
     "morfologio": [
       "e__adv"
-    ]
-  },
-  "heredar": {
-    "esperanto_words": [
-      "heredis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "heredar"
     ]
   },
   "heredebla": {
@@ -178740,11 +178369,12 @@
       "o__n"
     ]
   },
-  "Hipodromo": {
+  "hipodromo": {
     "esperanto_words": [
-      "Hipodromo"
+      "hipodromo"
     ],
     "sources": [
+      "io_wiktionary",
       "wikidata_labels"
     ],
     "morfologio": [
@@ -181447,17 +181077,6 @@
       "a__adj"
     ]
   },
-  "honorar": {
-    "esperanto_words": [
-      "honoras"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "Honorario": {
     "esperanto_words": [
       "Honorario"
@@ -181519,21 +181138,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "honorizar": {
-    "esperanto_words": [
-      "honoras"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "honrar"
     ]
   },
   "honoro": {
@@ -184612,7 +184216,6 @@
   },
   "identigar": {
     "esperanto_words": [
-      "identigas",
       "identigi"
     ],
     "sources": [
@@ -189732,19 +189335,6 @@
       "o__n"
     ]
   },
-  "indikesar": {
-    "esperanto_words": [
-      "indikas",
-      "indikis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "indikilo": {
     "esperanto_words": [
       "indikilo",
@@ -191369,19 +190959,6 @@
       "gripe"
     ]
   },
-  "influesar": {
-    "esperanto_words": [
-      "influas",
-      "influis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "influeso": {
     "esperanto_words": [
       "influo"
@@ -192848,8 +192425,6 @@
   },
   "inkluzivas": {
     "esperanto_words": [
-      "inkluzivas",
-      "inkluzivis",
       "inkluzivi"
     ],
     "sources": [
@@ -193702,21 +193277,6 @@
       "a__adj"
     ]
   },
-  "inspiresar": {
-    "esperanto_words": [
-      "inspiris"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "inspirarse"
-    ]
-  },
   "inspireso": {
     "esperanto_words": [
       "inspiro"
@@ -194273,18 +193833,6 @@
       "profesor",
       "profesora",
       "instructor"
-    ]
-  },
-  "instruktesar": {
-    "esperanto_words": [
-      "instruas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "instruktinta": {
@@ -195044,8 +194592,7 @@
   "integrala": {
     "esperanto_words": [
       "integra",
-      "integraĵa",
-      "entjera"
+      "integraĵa"
     ],
     "sources": [
       "io_wiktionary",
@@ -196168,18 +195715,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "interkonsentar": {
-    "esperanto_words": [
-      "interkonsentis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "interkonsento": {
@@ -197880,17 +197415,6 @@
       "o__n"
     ]
   },
-  "inventabis": {
-    "esperanto_words": [
-      "inventis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "inventanto": {
     "esperanto_words": [
       "inventanto"
@@ -197939,18 +197463,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "inventesar": {
-    "esperanto_words": [
-      "inventis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "inventinto": {
@@ -198129,18 +197641,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "invitabis": {
-    "esperanto_words": [
-      "invitas",
-      "invitis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "invitanta": {
@@ -206758,21 +206258,15 @@
       "a__adj"
     ]
   },
-  "jineto": {
+  "Jineto": {
     "esperanto_words": [
-      "ĝineto",
       "genoto"
     ],
     "sources": [
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "gineta"
     ]
   },
   "jinjero": {
@@ -216721,17 +216215,6 @@
       "cantata"
     ]
   },
-  "kantegir": {
-    "esperanto_words": [
-      "kantis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "kantiko": {
     "esperanto_words": [
       "kantiko"
@@ -218015,8 +217498,7 @@
   },
   "kaptir": {
     "esperanto_words": [
-      "kapti",
-      "kaptis"
+      "kapti"
     ],
     "sources": [
       "bert_embeddings"
@@ -218279,17 +217761,6 @@
       "o__n"
     ]
   },
-  "karakterisas": {
-    "esperanto_words": [
-      "karakterizas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "karakterizanta": {
     "esperanto_words": [
       "karakterizita"
@@ -218313,18 +217784,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "karakterizesar": {
-    "esperanto_words": [
-      "karakterizas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "karakterizita": {
@@ -218651,22 +218110,16 @@
       "o__n"
     ]
   },
-  "karbonaro": {
+  "Karbonaro": {
     "esperanto_words": [
-      "karbaro",
       "Karbonario",
       "karbonarismo"
     ],
     "sources": [
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "carbonario"
     ]
   },
   "Karbonatizit aquo": {
@@ -222585,9 +222038,7 @@
   },
   "katedrala": {
     "esperanto_words": [
-      "katedrala",
-      "predikeja",
-      "podia"
+      "katedrala"
     ],
     "sources": [
       "io_wiktionary",
@@ -223591,8 +223042,7 @@
   },
   "kavala": {
     "esperanto_words": [
-      "ĉevala",
-      "kava"
+      "ĉevala"
     ],
     "sources": [
       "io_wiktionary",
@@ -231929,21 +231379,6 @@
       "o__n"
     ]
   },
-  "kolerino": {
-    "esperanto_words": [
-      "ĥolerino"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "o__n"
-    ],
-    "spanish_words": [
-      "colerina"
-    ]
-  },
   "kolero": {
     "esperanto_words": [
       "ĥolero"
@@ -233747,18 +233182,6 @@
       "combinatoria"
     ]
   },
-  "kombinesar": {
-    "esperanto_words": [
-      "kombinas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "kombininta": {
     "esperanto_words": [
       "kombininta"
@@ -234095,17 +233518,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "komencabis": {
-    "esperanto_words": [
-      "komencas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "komencala": {
@@ -235928,18 +235340,6 @@
       "íntegro"
     ]
   },
-  "kompletar": {
-    "esperanto_words": [
-      "kompletigas",
-      "kompletigis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "komplete": {
     "esperanto_words": [
       "komplete"
@@ -235955,19 +235355,6 @@
     "spanish_words": [
       "completamente",
       "totalmente"
-    ]
-  },
-  "kompleteskar": {
-    "esperanto_words": [
-      "kompletigas",
-      "kompletigis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "kompleteso": {
@@ -236604,17 +235991,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "komprabis": {
-    "esperanto_words": [
-      "komputis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "komprado": {
@@ -238568,18 +237944,6 @@
       "a__adj"
     ]
   },
-  "kondamnesar": {
-    "esperanto_words": [
-      "kondamnis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "kondamnita": {
     "esperanto_words": [
       "kondamnita"
@@ -239554,18 +238918,6 @@
       "a__adj"
     ]
   },
-  "konfirmesar": {
-    "esperanto_words": [
-      "konfirmis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "konfirmita": {
     "esperanto_words": [
       "konfirmita"
@@ -239770,18 +239122,6 @@
     ],
     "spanish_words": [
       "conformemente"
-    ]
-  },
-  "konformesar": {
-    "esperanto_words": [
-      "konfirmis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "konformeso": {
@@ -242170,7 +241510,6 @@
   },
   "konservesar": {
     "esperanto_words": [
-      "konservis",
       "konservi"
     ],
     "sources": [
@@ -242317,18 +241656,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "konsideresar": {
-    "esperanto_words": [
-      "konsideras"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "konsiderinda": {
@@ -242798,21 +242125,6 @@
       "o__n"
     ]
   },
-  "konsolidar": {
-    "esperanto_words": [
-      "konstruas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "consolidar"
-    ]
-  },
   "konsomeo": {
     "esperanto_words": [
       "konsomeo"
@@ -243263,18 +242575,6 @@
       "a__adj"
     ]
   },
-  "konstatesar": {
-    "esperanto_words": [
-      "konstatis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "konstatinta": {
     "esperanto_words": [
       "konstatinta"
@@ -243535,29 +242835,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "konstructar": {
-    "esperanto_words": [
-      "konstruas",
-      "konstruigis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "konstruktabas": {
-    "esperanto_words": [
-      "konstruas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "konstruktado": {
@@ -244266,20 +243543,6 @@
     ],
     "spanish_words": [
       "contante"
-    ]
-  },
-  "kontante": {
-    "esperanto_words": [
-      "kalkulante",
-      "nombrante",
-      "numerante"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "e__adv"
     ]
   },
   "kontar": {
@@ -245608,8 +244871,6 @@
   },
   "kontribuis": {
     "esperanto_words": [
-      "kontribuis",
-      "kontribuas",
       "kontribui"
     ],
     "sources": [
@@ -251069,19 +250330,6 @@
       "creencia"
     ]
   },
-  "kredigar": {
-    "esperanto_words": [
-      "kredis",
-      "kredas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "kredinda": {
     "esperanto_words": [
       "kredinda",
@@ -251528,30 +250776,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "kreskabas": {
-    "esperanto_words": [
-      "kreskas",
-      "kreskis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "kreskabis": {
-    "esperanto_words": [
-      "kreskis",
-      "kreskas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "kreskado": {
@@ -256402,18 +255626,6 @@
       "a__adj"
     ]
   },
-  "kultivesar": {
-    "esperanto_words": [
-      "kultivas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "kultivisto": {
     "esperanto_words": [
       "kultivisto",
@@ -256836,17 +256048,6 @@
       "o__n"
     ]
   },
-  "kunfondis": {
-    "esperanto_words": [
-      "kunfondis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "kunfrataro": {
     "esperanto_words": [
       "frateco",
@@ -257173,18 +256374,6 @@
       "a__adj"
     ]
   },
-  "kunportar": {
-    "esperanto_words": [
-      "kunportis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "kunsido": {
     "esperanto_words": [
       "kunsido"
@@ -257297,19 +256486,19 @@
       "o__n"
     ]
   },
-  "kunvokar": {
+  "kunvoko": {
     "esperanto_words": [
-      "kunvenas"
+      "alvoko"
     ],
     "sources": [
-      "bert_embeddings",
       "io_wiktionary"
     ],
     "morfologio": [
-      "ar__vblex"
+      "o__n"
     ],
     "spanish_words": [
-      "convocar"
+      "citación",
+      "llamamiento"
     ]
   },
   "Kuomintang": {
@@ -260322,7 +259511,6 @@
   },
   "laborir": {
     "esperanto_words": [
-      "laboras",
       "laboranta",
       "laborante"
     ],
@@ -261647,19 +260835,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "lamino": {
-    "esperanto_words": [
-      "lamenino",
-      "klingino"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "o__n"
     ]
   },
   "lamo": {
@@ -266923,17 +266098,6 @@
       "a__adj"
     ]
   },
-  "lerneskis": {
-    "esperanto_words": [
-      "lernas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "lernilo": {
     "esperanto_words": [
       "lernilo",
@@ -270003,24 +269167,18 @@
       "o__n"
     ]
   },
-  "limeto": {
+  "Limeto": {
     "esperanto_words": [
-      "ungofajlileto",
       "Citrus limetta",
       "Limedujo"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "limetta dulce, limón dulce mediterráneo, limón dulce, lima dulce"
     ]
   },
   "limfala": {
@@ -270061,30 +269219,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "limita": {
-    "esperanto_words": [
-      "fajlita"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "a__adj"
-    ]
-  },
-  "limite": {
-    "esperanto_words": [
-      "fajlite"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "e__adv"
     ]
   },
   "limito": {
@@ -271565,17 +270699,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "listizesas": {
-    "esperanto_words": [
-      "listigas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "listizita": {
@@ -283389,17 +282512,6 @@
       "o__n"
     ]
   },
-  "marcellus": {
-    "esperanto_words": [
-      "marcus"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "marchado": {
     "esperanto_words": [
       "marŝado"
@@ -291445,17 +290557,6 @@
       "o__n"
     ]
   },
-  "membrigis": {
-    "esperanto_words": [
-      "membris"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "membro": {
     "esperanto_words": [
       "membro"
@@ -291632,33 +290733,6 @@
     ],
     "spanish_words": [
       "memorial"
-    ]
-  },
-  "memorigar": {
-    "esperanto_words": [
-      "memorigas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "conmemorar"
-    ]
-  },
-  "memorigesar": {
-    "esperanto_words": [
-      "memorigas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "memorigilo": {
@@ -293872,27 +292946,18 @@
       "o__n"
     ]
   },
-  "metilo": {
+  "Metilo": {
     "esperanto_words": [
-      "surmetilo",
-      "portilo",
-      "surportilo",
-      "vestilo",
       "Metila grupo",
       "metilogrupo"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "metilo"
     ]
   },
   "metita": {
@@ -301604,9 +300669,7 @@
   },
   "modulo": {
     "esperanto_words": [
-      "modulo",
-      "reĝimulo",
-      "fasonulo"
+      "modulo"
     ],
     "sources": [
       "eowiki_langlinks",
@@ -305421,17 +304484,6 @@
       "o__n"
     ]
   },
-  "mortigabis": {
-    "esperanto_words": [
-      "mortigas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "mortigado": {
     "esperanto_words": [
       "mortigado"
@@ -305582,7 +304634,6 @@
   "mortigir": {
     "esperanto_words": [
       "mortiga",
-      "mortigas",
       "mortigi"
     ],
     "sources": [
@@ -309514,7 +308565,6 @@
     "sources": [
       "eowiki_langlinks",
       "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
@@ -313958,6 +313008,18 @@
       "desgaire"
     ]
   },
+  "neglijeso": {
+    "esperanto_words": [
+      "neglektadeco"
+    ],
+    "sources": [
+      "io_wiktionary",
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "o__n"
+    ]
+  },
   "neglijita": {
     "esperanto_words": [
       "neglektita"
@@ -313968,6 +313030,20 @@
     ],
     "morfologio": [
       "a__adj"
+    ]
+  },
+  "neglijo": {
+    "esperanto_words": [
+      "neglektado"
+    ],
+    "sources": [
+      "io_wiktionary"
+    ],
+    "morfologio": [
+      "o__n"
+    ],
+    "spanish_words": [
+      "negligencia"
     ]
   },
   "negociado": {
@@ -320133,17 +319209,6 @@
       "nominativo"
     ]
   },
-  "nominezas": {
-    "esperanto_words": [
-      "nomigas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "nomininta": {
     "esperanto_words": [
       "nomuminta"
@@ -320213,13 +319278,46 @@
       "a__adj"
     ]
   },
-  "nomizar": {
+  "nomizado": {
     "esperanto_words": [
-      "nomigis",
-      "nomigas"
+      "nomado"
     ],
     "sources": [
-      "bert_embeddings",
+      "io_wiktionary",
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "o__n"
+    ]
+  },
+  "nomizanta": {
+    "esperanto_words": [
+      "nomanta"
+    ],
+    "sources": [
+      "io_wiktionary",
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "a__adj"
+    ]
+  },
+  "nomizante": {
+    "esperanto_words": [
+      "nomante"
+    ],
+    "sources": [
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "e__adv"
+    ]
+  },
+  "nomizar": {
+    "esperanto_words": [
+      "nomi"
+    ],
+    "sources": [
       "io_wiktionary"
     ],
     "morfologio": [
@@ -320229,16 +319327,37 @@
       "llamar"
     ]
   },
-  "nomizesar": {
+  "nomizata": {
     "esperanto_words": [
-      "nomis"
+      "nomata"
     ],
     "sources": [
-      "bert_embeddings",
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "a__adj"
+    ]
+  },
+  "nomizesar": {
+    "esperanto_words": [
+      "esti nomita"
+    ],
+    "sources": [
       "io_wiktionary"
     ],
     "morfologio": [
       "ar__vblex"
+    ]
+  },
+  "nomizinto": {
+    "esperanto_words": [
+      "nominto"
+    ],
+    "sources": [
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "o__n"
     ]
   },
   "nomizita": {
@@ -320247,7 +319366,8 @@
     ],
     "sources": [
       "bert_embeddings",
-      "io_wiktionary"
+      "io_wiktionary",
+      "morphological_expansion"
     ],
     "morfologio": [
       "a__adj"
@@ -320264,6 +319384,17 @@
       "a__adj"
     ]
   },
+  "nomizite": {
+    "esperanto_words": [
+      "nomite"
+    ],
+    "sources": [
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "e__adv"
+    ]
+  },
   "nomizo": {
     "esperanto_words": [
       "nomigo"
@@ -320274,6 +319405,17 @@
     ],
     "morfologio": [
       "o__n"
+    ]
+  },
+  "nomizonta": {
+    "esperanto_words": [
+      "nomonta"
+    ],
+    "sources": [
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "a__adj"
     ]
   },
   "nomo": {
@@ -321312,6 +320454,31 @@
     ],
     "morfologio": [
       "e__adv"
+    ]
+  },
+  "normaligar": {
+    "esperanto_words": [
+      "normigi"
+    ],
+    "sources": [
+      "io_wiktionary"
+    ],
+    "morfologio": [
+      "ar__vblex"
+    ],
+    "spanish_words": [
+      "normalizar"
+    ]
+  },
+  "normaligita": {
+    "esperanto_words": [
+      "normigita"
+    ],
+    "sources": [
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "a__adj"
     ]
   },
   "Norman": {
@@ -323460,8 +322627,7 @@
   },
   "nuligar": {
     "esperanto_words": [
-      "nuligi",
-      "nuligis"
+      "nuligi"
     ],
     "sources": [
       "bert_embeddings",
@@ -332345,17 +331511,6 @@
       "originariamente"
     ]
   },
-  "originesis": {
-    "esperanto_words": [
-      "originas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "origino": {
     "esperanto_words": [
       "origino",
@@ -340436,28 +339591,6 @@
       "verbal"
     ]
   },
-  "parolabas": {
-    "esperanto_words": [
-      "parolas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "parolabis": {
-    "esperanto_words": [
-      "parolas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "Parolacho": {
     "esperanto_words": [
       "Sakro"
@@ -341477,28 +340610,6 @@
     ],
     "morfologio": []
   },
-  "partoprenabas": {
-    "esperanto_words": [
-      "partoprenas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "partoprenabis": {
-    "esperanto_words": [
-      "partoprenas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "partoprenado": {
     "esperanto_words": [
       "partoprenado"
@@ -341592,17 +340703,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "partoprenir": {
-    "esperanto_words": [
-      "partoprenis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "partoprenisto": {
@@ -342075,18 +341175,6 @@
     ],
     "spanish_words": [
       "pasionaria"
-    ]
-  },
-  "pasigar": {
-    "esperanto_words": [
-      "pasis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "pasinta": {
@@ -349315,6 +348403,20 @@
       "o__n"
     ]
   },
+  "personaligo": {
+    "esperanto_words": [
+      "personigo"
+    ],
+    "sources": [
+      "io_wiktionary"
+    ],
+    "morfologio": [
+      "o__n"
+    ],
+    "spanish_words": [
+      "personalización"
+    ]
+  },
   "personaro": {
     "esperanto_words": [
       "personaro",
@@ -350087,17 +349189,6 @@
     ],
     "spanish_words": [
       "pétalo"
-    ]
-  },
-  "petar": {
-    "esperanto_words": [
-      "petas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "Petar Stoyanov": {
@@ -356956,7 +356047,6 @@
   },
   "plibonigar": {
     "esperanto_words": [
-      "plibonigis",
       "plibonigi"
     ],
     "sources": [
@@ -363144,18 +362234,6 @@
       "o__n"
     ]
   },
-  "posedeskar": {
-    "esperanto_words": [
-      "posedas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "posedeso": {
     "esperanto_words": [
       "posedeco"
@@ -363721,11 +362799,11 @@
   },
   "postulo": {
     "esperanto_words": [
-      "poŝtulo"
+      "postulo"
     ],
     "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
+      "bert_embeddings",
+      "io_wiktionary"
     ],
     "morfologio": [
       "o__n"
@@ -364909,7 +363987,6 @@
   },
   "praktikesar": {
     "esperanto_words": [
-      "praktikis",
       "praktiki"
     ],
     "sources": [
@@ -365937,18 +365014,6 @@
       "e__adv"
     ]
   },
-  "preferesar": {
-    "esperanto_words": [
-      "preferas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "preferinda": {
     "esperanto_words": [
       "preferinda"
@@ -366682,17 +365747,6 @@
       "a__adj"
     ]
   },
-  "preparabis": {
-    "esperanto_words": [
-      "preparis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "preparado": {
     "esperanto_words": [
       "preparado"
@@ -367343,17 +366397,6 @@
       "pasar rebasando"
     ]
   },
-  "preterflugas": {
-    "esperanto_words": [
-      "preteriras"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "preterito": {
     "esperanto_words": [
       "preterito",
@@ -367639,28 +366682,6 @@
       "presente"
     ]
   },
-  "prezentar": {
-    "esperanto_words": [
-      "prezentis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "prezentas": {
-    "esperanto_words": [
-      "prezentas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "prezentata": {
     "esperanto_words": [
       "prezentata"
@@ -367686,28 +366707,6 @@
     ],
     "spanish_words": [
       "actualmente"
-    ]
-  },
-  "prezentesar": {
-    "esperanto_words": [
-      "prezentis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "prezentesis": {
-    "esperanto_words": [
-      "prezentis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "prezenteso": {
@@ -367737,17 +366736,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "prezentis": {
-    "esperanto_words": [
-      "prezentis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "prezentita": {
@@ -368124,17 +367112,6 @@
     ],
     "spanish_words": [
       "sentir comezón / picazón"
-    ]
-  },
-  "prilaboris": {
-    "esperanto_words": [
-      "prilaboris"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "prima": {
@@ -370038,18 +369015,6 @@
     ],
     "morfologio": []
   },
-  "produktabis": {
-    "esperanto_words": [
-      "produktas",
-      "produktis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "produktado": {
     "esperanto_words": [
       "produktado"
@@ -370526,18 +369491,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "profeso": {
-    "esperanto_words": [
-      "profaneco"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "o__n"
     ]
   },
   "profesoro": {
@@ -371293,13 +370246,11 @@
   },
   "projektilo": {
     "esperanto_words": [
-      "pafaĵo",
-      "projekciilo"
+      "pafaĵo"
     ],
     "sources": [
       "eowiki_langlinks",
       "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
@@ -371497,17 +370448,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "proklamabis": {
-    "esperanto_words": [
-      "proklamis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "proklamado": {
@@ -373194,9 +372134,7 @@
   },
   "protekar": {
     "esperanto_words": [
-      "protekti",
-      "protektis",
-      "protektas"
+      "protekti"
     ],
     "sources": [
       "bert_embeddings"
@@ -373334,19 +372272,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "protektesar": {
-    "esperanto_words": [
-      "protektas",
-      "protektis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "protekteso": {
@@ -376342,19 +375267,6 @@
       "a__adj"
     ]
   },
-  "provizesar": {
-    "esperanto_words": [
-      "provizis",
-      "provizas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "provizilo": {
     "esperanto_words": [
       "provizilo"
@@ -376643,7 +375555,6 @@
   },
   "proza": {
     "esperanto_words": [
-      "pra",
       "proza"
     ],
     "sources": [
@@ -377978,22 +376889,6 @@
       "o__n"
     ]
   },
-  "publikigar": {
-    "esperanto_words": [
-      "publikigas",
-      "publikigis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "hacer publicidad"
-    ]
-  },
   "publikigata": {
     "esperanto_words": [
       "publikita",
@@ -378008,8 +376903,6 @@
   },
   "publikigesar": {
     "esperanto_words": [
-      "publikigas",
-      "publikigis",
       "publikigi"
     ],
     "sources": [
@@ -380977,18 +379870,6 @@
     "spanish_words": [
       "quark",
       "cuark"
-    ]
-  },
-  "quaro": {
-    "esperanto_words": [
-      "kiaro"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "o__n"
     ]
   },
   "Quarquarimi-kuko": {
@@ -387940,18 +386821,6 @@
       "a__adj"
     ]
   },
-  "reflektesar": {
-    "esperanto_words": [
-      "reflektas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "reflektilo": {
     "esperanto_words": [
       "reflektilo",
@@ -393472,7 +392341,6 @@
   },
   "reprezentesar": {
     "esperanto_words": [
-      "reprezentis",
       "reprezenti"
     ],
     "sources": [
@@ -395495,18 +394363,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "retenesar": {
-    "esperanto_words": [
-      "retenis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "reteninta": {
@@ -398193,7 +397049,7 @@
   },
   "riadmisar": {
     "esperanto_words": [
-      "readmis"
+      "reakcepti"
     ],
     "sources": [
       "io_wiktionary"
@@ -399757,6 +398613,20 @@
     "spanish_words": [
       "recordar",
       "rememorar"
+    ]
+  },
+  "rimemoro": {
+    "esperanto_words": [
+      "rememoro"
+    ],
+    "sources": [
+      "io_wiktionary"
+    ],
+    "morfologio": [
+      "o__n"
+    ],
+    "spanish_words": [
+      "reminiscencia"
     ]
   },
   "rimeno": {
@@ -405792,21 +404662,6 @@
       "arrullar"
     ]
   },
-  "rukulo": {
-    "esperanto_words": [
-      "ŝpinspindelulo"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "o__n"
-    ],
-    "spanish_words": [
-      "arrullo"
-    ]
-  },
   "Rul-domo": {
     "esperanto_words": [
       "Ruldomo"
@@ -405822,7 +404677,6 @@
   },
   "rulado": {
     "esperanto_words": [
-      "ruliĝado",
       "rulado"
     ],
     "sources": [
@@ -427508,13 +426362,14 @@
   },
   "sive": {
     "esperanto_words": [
-      "kribrile"
+      "ĉu",
+      "aŭ"
     ],
     "sources": [
-      "morphological_expansion"
+      "io_wiktionary"
     ],
     "morfologio": [
-      "e__adv"
+      "__cnjcoo"
     ],
     "spanish_words": [
       "sea"
@@ -429391,8 +428246,6 @@
   },
   "skribabis": {
     "esperanto_words": [
-      "skribis",
-      "skribas",
       "skribi"
     ],
     "sources": [
@@ -429529,18 +428382,6 @@
       "escritor"
     ]
   },
-  "skribeskis": {
-    "esperanto_words": [
-      "skribas",
-      "skribis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "skribilo": {
     "esperanto_words": [
       "skribilo"
@@ -429577,7 +428418,6 @@
   },
   "skribir": {
     "esperanto_words": [
-      "skribas",
       "skribo",
       "skribi"
     ],
@@ -441823,7 +440663,6 @@
   },
   "stipulo": {
     "esperanto_words": [
-      "tigulo",
       "stipulo"
     ],
     "sources": [
@@ -443758,17 +442597,6 @@
       "estudiante"
     ]
   },
-  "studiabis": {
-    "esperanto_words": [
-      "studis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "studiado": {
     "esperanto_words": [
       "studado"
@@ -445490,22 +444318,6 @@
     ],
     "spanish_words": [
       "platillo"
-    ]
-  },
-  "subtenar": {
-    "esperanto_words": [
-      "subtenas",
-      "subtenis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "sostener"
     ]
   },
   "subtera": {
@@ -448850,22 +447662,6 @@
       "a__adj"
     ]
   },
-  "superesar": {
-    "esperanto_words": [
-      "superas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "superar",
-      "ultrapasar"
-    ]
-  },
   "supereso": {
     "esperanto_words": [
       "supereco"
@@ -448933,18 +447729,6 @@
     ],
     "spanish_words": [
       "superior"
-    ]
-  },
-  "superirabis": {
-    "esperanto_words": [
-      "superas",
-      "superis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "superiranta": {
@@ -449654,18 +448438,6 @@
     ],
     "morfologio": [
       "e__adv"
-    ]
-  },
-  "supozesar": {
-    "esperanto_words": [
-      "supozas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "supozita": {
@@ -452992,12 +451764,10 @@
   },
   "tala": {
     "esperanto_words": [
-      "tia",
-      "tala"
+      "tia"
     ],
     "sources": [
-      "closed_class_tables",
-      "morphological_expansion"
+      "closed_class_tables"
     ],
     "morfologio": [
       "a__adj"
@@ -454387,23 +453157,17 @@
       "o__n"
     ]
   },
-  "tartaro": {
+  "Tartaro": {
     "esperanto_words": [
-      "tortaro",
       "Kalia bitartrato"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "tártaro"
     ]
   },
   "Tartaros": {
@@ -456421,17 +455185,6 @@
       "temerario"
     ]
   },
-  "temir": {
-    "esperanto_words": [
-      "temis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "Temis": {
     "esperanto_words": [
       "Temiso",
@@ -456848,22 +455601,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "tendencar": {
-    "esperanto_words": [
-      "tendencas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "tender a",
-      "tener tal tendencia"
     ]
   },
   "tendenceso": {
@@ -458473,9 +457210,7 @@
   },
   "terino": {
     "esperanto_words": [
-      "terino",
-      "grundino",
-      "terglobino"
+      "terino"
     ],
     "sources": [
       "io_wiktionary",
@@ -458590,6 +457325,31 @@
       "e__adv"
     ]
   },
+  "termina": {
+    "esperanto_words": [
+      "termina",
+      "limŝtona"
+    ],
+    "sources": [
+      "io_wiktionary",
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "a__adj"
+    ]
+  },
+  "terminala": {
+    "esperanto_words": [
+      "termina",
+      "limŝtona"
+    ],
+    "sources": [
+      "morphological_expansion"
+    ],
+    "morfologio": [
+      "a__adj"
+    ]
+  },
   "terminaro": {
     "esperanto_words": [
       "terminaro",
@@ -458611,16 +457371,12 @@
   },
   "termino": {
     "esperanto_words": [
-      "banejino",
-      "banlokino",
-      "varmobanejino",
-      "termobanejino",
-      "Termino"
+      "termino",
+      "limŝtono"
     ],
     "sources": [
       "eowiki_langlinks",
       "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
@@ -463929,25 +462685,17 @@
       "suplicio"
     ]
   },
-  "tormentilo": {
+  "Tormentilo": {
     "esperanto_words": [
-      "turmentilo",
-      "torturilo",
       "Trifingra potentilo"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "sietenrama",
-      "tormentila"
     ]
   },
   "tormentita": {
@@ -465108,18 +463856,6 @@
       "traductor"
     ]
   },
-  "tradukesar": {
-    "esperanto_words": [
-      "tradukis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "tradukilo": {
     "esperanto_words": [
       "tradukilo"
@@ -465306,18 +464042,6 @@
       "movimiento"
     ]
   },
-  "trafluar": {
-    "esperanto_words": [
-      "trafluas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "tragedio": {
     "esperanto_words": [
       "tragedio"
@@ -465481,32 +464205,6 @@
       "o__n"
     ]
   },
-  "trairar": {
-    "esperanto_words": [
-      "trairas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "atravesar"
-    ]
-  },
-  "trairir": {
-    "esperanto_words": [
-      "trairas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "traito": {
     "esperanto_words": [
       "karakterizilo"
@@ -465635,8 +464333,6 @@
   },
   "traktar": {
     "esperanto_words": [
-      "traktas",
-      "traktis",
       "trakti"
     ],
     "sources": [
@@ -465666,32 +464362,6 @@
     ],
     "spanish_words": [
       "tratado"
-    ]
-  },
-  "traktesar": {
-    "esperanto_words": [
-      "traktas",
-      "traktis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "trakteskar": {
-    "esperanto_words": [
-      "traktas",
-      "traktis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "trakto": {
@@ -466268,7 +464938,6 @@
   },
   "transformesar": {
     "esperanto_words": [
-      "transformis",
       "transformi"
     ],
     "sources": [
@@ -466430,23 +465099,6 @@
       "Transilvania"
     ]
   },
-  "transirar": {
-    "esperanto_words": [
-      "transiris",
-      "transiras"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "rebasar",
-      "atravesar"
-    ]
-  },
   "transiro": {
     "esperanto_words": [
       "transiro",
@@ -466558,22 +465210,6 @@
       "o__n"
     ]
   },
-  "translojar": {
-    "esperanto_words": [
-      "transloĝiĝis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "mudarse",
-      "trasladarse"
-    ]
-  },
   "transmara": {
     "esperanto_words": [
       "transira"
@@ -466637,34 +465273,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "transpasar": {
-    "esperanto_words": [
-      "transiras",
-      "transiris"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
-  "transpirar": {
-    "esperanto_words": [
-      "transiris"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "transpirar"
     ]
   },
   "transpiro": {
@@ -466859,17 +465467,6 @@
       "o__n"
     ]
   },
-  "transprenis": {
-    "esperanto_words": [
-      "transprenis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "transpreno": {
     "esperanto_words": [
       "transigo"
@@ -466908,18 +465505,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "trapasar": {
-    "esperanto_words": [
-      "trapasas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "trapezo": {
@@ -467429,9 +466014,8 @@
       "a__adj"
     ]
   },
-  "treso": {
+  "Treso": {
     "esperanto_words": [
-      "treco",
       "Plektaĵo",
       "plekto",
       "Harplektaĵo",
@@ -467439,16 +466023,11 @@
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "trenza"
     ]
   },
   "tresto": {
@@ -469343,18 +467922,6 @@
       "e__adv"
     ]
   },
-  "trovesar": {
-    "esperanto_words": [
-      "troveblas"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "trovilo": {
     "esperanto_words": [
       "trovilo",
@@ -469393,8 +467960,6 @@
   },
   "trovir": {
     "esperanto_words": [
-      "trovis",
-      "trovas",
       "trovebla"
     ],
     "sources": [
@@ -470158,21 +468723,6 @@
     ],
     "morfologio": [
       "a__adj"
-    ]
-  },
-  "tuberkulino": {
-    "esperanto_words": [
-      "tuberino"
-    ],
-    "sources": [
-      "io_wiktionary",
-      "morphological_expansion"
-    ],
-    "morfologio": [
-      "o__n"
-    ],
-    "spanish_words": [
-      "tuberculina"
     ]
   },
   "tuberkulo": {
@@ -471380,26 +469930,6 @@
     ],
     "morfologio": [
       "o__n"
-    ]
-  },
-  "turnar": {
-    "esperanto_words": [
-      "turnas",
-      "turnis"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ],
-    "spanish_words": [
-      "dar vueltas",
-      "volver",
-      "girar",
-      "volverse",
-      "girarse"
     ]
   },
   "turnbull": {
@@ -478026,18 +476556,6 @@
       "a__adj"
     ]
   },
-  "valorigar": {
-    "esperanto_words": [
-      "valoras"
-    ],
-    "sources": [
-      "bert_embeddings",
-      "io_wiktionary"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "valorinta": {
     "esperanto_words": [
       "valorinta"
@@ -480613,23 +479131,17 @@
       "o__n"
     ]
   },
-  "velino": {
+  "Velino": {
     "esperanto_words": [
-      "vualino",
       "Veleno"
     ],
     "sources": [
       "eowiki_langlinks",
-      "io_wiktionary",
-      "morphological_expansion",
       "wikidata_labels",
       "wikipedia_langlinks"
     ],
     "morfologio": [
       "o__n"
-    ],
-    "spanish_words": [
-      "vitela"
     ]
   },
   "velkanta": {
@@ -481630,8 +480142,7 @@
   },
   "ventilo": {
     "esperanto_words": [
-      "ventilo",
-      "blovilo"
+      "ventilo"
     ],
     "sources": [
       "io_wiktionary",
@@ -484890,17 +483401,6 @@
     ],
     "morfologio": [
       "e__adv"
-    ]
-  },
-  "videblesis": {
-    "esperanto_words": [
-      "videblas"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
     ]
   },
   "videbleso": {
@@ -488659,18 +487159,6 @@
       "a__adj"
     ]
   },
-  "vizitabis": {
-    "esperanto_words": [
-      "vizitas",
-      "vizitis"
-    ],
-    "sources": [
-      "bert_embeddings"
-    ],
-    "morfologio": [
-      "ar__vblex"
-    ]
-  },
   "vizitado": {
     "esperanto_words": [
       "vizitado"
@@ -488783,9 +487271,7 @@
   },
   "vizitir": {
     "esperanto_words": [
-      "vizitis",
-      "viziti",
-      "vizitas"
+      "viziti"
     ],
     "sources": [
       "bert_embeddings"
