@@ -2,6 +2,7 @@ const fs = require('fs');
 const path = require('path');
 const { isSitemapWorthy } = require('./scripts/sitemap-filter');
 const { isCoreCandidate, isEoVerbForm } = require('./scripts/google-core');
+const { readRecrawlList, recrawlSitemapXml } = require('./scripts/google-recrawl');
 
 const DOMAIN = 'https://vortaro.lipu.dev';
 const DICTIONARY_PATH = path.join(__dirname, 'dictionary.json');
@@ -515,6 +516,15 @@ fs.writeFileSync(
   + `\n</sitemapindex>\n`
 );
 console.log(`✅ Sitemap index: ${sitemapFiles.length} files (${ioEoUrls} io-eo + ${eoIoUrls} eo-io word URLs, ${browseUrls.length + LANDINGS.length - 1 + 5} pages), lastmod ${buildDate}.`);
+
+// Google only, temporary: indexed pages that have since become noindex or gone,
+// so Google recrawls them (scripts/google-recrawl.js). Not in the index above.
+const recrawlFile = path.join(__dirname, 'scripts', 'google-recrawl.txt');
+if (fs.existsSync(recrawlFile)) {
+  const recrawl = readRecrawlList(fs.readFileSync(recrawlFile, 'utf8'));
+  fs.writeFileSync(path.join(__dirname, 'sitemap-google-recrawl.xml'), recrawlSitemapXml(recrawl, buildDate));
+  console.log(`✅ Google recrawl sitemap: ${recrawl.length} URLs (submit sitemap-google-recrawl.xml in Search Console only).`);
+}
 
 // --- Per-letter SEO shards for server-side rendering of word pages ---------
 // The _worker.js injects each /io-eo/<word> page's actual translations into the
