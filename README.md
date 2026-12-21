@@ -100,6 +100,12 @@ unaffected (#192). `generate_seo.js` marks the core with `k:1` in the shards. To
 rebuild the list, run `node generate_seo.js` and then
 `node scripts/build-google-core.js <apertium-dev>/extractor/work/io_wiki_frequency.json`.
 
+`sitemap-google-recrawl.xml` is **temporary and for Google only**: the word pages
+Google still had indexed on 2026-12-21 although they are now noindex or gone
+(`scripts/google-recrawl.txt`, from the Search Console export of indexed pages).
+It is not in `sitemap.xml`; submit it in Search Console by hand. Delete the list and
+the submission once Search Console no longer shows those pages as indexed.
+
 The `yandex_*.html` files at the repo root are Yandex Webmaster ownership checks
 (`yandex_f7ea06667ea3f0ff.html` for vortaro.lipu.dev, `yandex_a4663d340339ec30.html`
 for the old ido-vortaro.pages.dev host) and are deployed as-is — don't delete them,
