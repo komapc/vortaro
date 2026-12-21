@@ -30,9 +30,11 @@ describe('recrawlSitemapXml', () => {
   });
 });
 
-describe('scripts/google-recrawl.txt', () => {
+// The list is temporary: once it is deleted (see README), there is nothing to check.
+const listFile = path.join(__dirname, '..', 'scripts', 'google-recrawl.txt');
+(fs.existsSync(listFile) ? describe : describe.skip)('scripts/google-recrawl.txt', () => {
   test('parses, and lists no Google core word', () => {
-    const urls = readRecrawlList(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'google-recrawl.txt'), 'utf8'));
+    const urls = readRecrawlList(fs.readFileSync(listFile, 'utf8'));
     expect(urls.length).toBeGreaterThan(0);
     const core = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'scripts', 'google-core-io.json'), 'utf8')).words;
     const listed = new Set(urls.filter((u) => u.includes('/io-eo/'))
