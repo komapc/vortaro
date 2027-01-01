@@ -16,11 +16,11 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@testing-library/dom": "^10.4.2",
-    "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1",
     "jest": "^30.5.2",
     "jest-environment-jsdom": "^30.5.2",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.177.0"
   },
   "keywords": [
     "ido",
